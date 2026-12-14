@@ -1,0 +1,5 @@
+content:
+  - name: homepage
+    label: Main Webpage (index.html)
+    type: file
+    path: index.html
